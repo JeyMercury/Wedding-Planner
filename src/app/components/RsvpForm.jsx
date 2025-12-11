@@ -365,7 +365,7 @@ export default function RsvpForm() {
                 Por favor, elige tu preferencia para el plato principal:
               </p>
               <div className="flex flex-col sm:flex-row gap-4 text-sm text-gray-700">
-                {["Carne", "Pescado"].map((opcion) => (
+                {["Carne (Solomillo de vaca con salsa PX y mostaza)", "Pescado (Bacalao en dos tintas)"].map((opcion) => (
                   <label key={opcion} className="flex items-center gap-2">
                     <input
                       type="radio"
